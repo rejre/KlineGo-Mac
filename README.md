@@ -10,7 +10,7 @@
 
 ### [⬇️ 下载 Mac 版 DMG](https://github.com/rejre/KlineGo-Mac/releases/download/mac-v1.0.0/KlineGo-v1.0.0-macOS-arm64.dmg)
 
-[发布页](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0) · SHA-256 `c0fea77210f733136df63f4469f5f433a3cf76cdc2f62d4afe708a49b5d210e0`
+[发布页](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0) · SHA-256 `0773a7679b151f5497e4ec7235407540770cb7c5f451171a7e25275b434351b6`
 
 - 大屏多标签看盘：自选、K 线、五档盘口同屏
 - 多周期与自定义周期、画线通道、MACD / RSI / BOLL 等指标
