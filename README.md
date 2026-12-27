@@ -8,9 +8,9 @@
 
 **最新版 v1.0.0** · Apple Silicon（arm64）· 约 125 MB
 
-### [⬇️ 下载 Mac 版 DMG](https://github.com/rejre/KlineGo-Mac/releases/download/mac-v1.0.0/AShareChart-v1.0.0-macOS-arm64.dmg)
+### [⬇️ 下载 Mac 版 DMG](https://github.com/rejre/KlineGo-Mac/releases/download/mac-v1.0.0/KlineGo-v1.0.0-macOS-arm64.dmg)
 
-[发布页](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0) · SHA-256 `81e8fa0c3c82e06674a490aa6630b1e56d7e859ffbcd24cf6f738480b031b053`
+[发布页](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0) · SHA-256 `c0fea77210f733136df63f4469f5f433a3cf76cdc2f62d4afe708a49b5d210e0`
 
 - 大屏多标签看盘：自选、K 线、五档盘口同屏
 - 多周期与自定义周期、画线通道、MACD / RSI / BOLL 等指标
