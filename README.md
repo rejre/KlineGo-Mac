@@ -6,11 +6,11 @@
 
 ## 🍎 下载
 
-**最新版 v1.0.0** · Apple Silicon（arm64）· 约 125 MB
+**最新版 v1.0.3** · Apple Silicon（arm64）· 约 123 MB
 
-### [⬇️ 下载 Mac 版 DMG](https://github.com/rejre/KlineGo-Mac/releases/download/mac-v1.0.0/KlineGo-v1.0.0-macOS-arm64.dmg)
+### [⬇️ 下载 Mac 版 DMG](https://github.com/rejre/KlineGo-Mac/releases/latest)
 
-[发布页](https://github.com/rejre/KlineGo-Mac/releases/tag/mac-v1.0.0) · SHA-256 `0773a7679b151f5497e4ec7235407540770cb7c5f451171a7e25275b434351b6`
+[发布页](https://github.com/rejre/KlineGo-Mac/releases/latest)
 
 - 大屏多标签看盘：自选、K 线、五档盘口同屏
 - 多周期与自定义周期、画线通道、MACD / RSI / BOLL 等指标
